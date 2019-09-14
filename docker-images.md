@@ -1,7 +1,7 @@
 ![SkycoinExplorer](../../Images/blob/master/headers/explorer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYCOIN**](../../Skycoin/wiki) » [**EXPLORER**](./) » **DOCKER IMAGES**
 
-> TODO put readme.md'S text in here
+> TODO put text of the link-destination in here
 
 # Docker images
 
