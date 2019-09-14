@@ -1,6 +1,8 @@
 ![SkycoinExplorer](../../Images/blob/master/headers/explorer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYCOIN**](../../Skycoin/wiki) » [**EXPLORER**](./) » **DOCKER IMAGES**
 
+> TODO put readme.md'S text in here
+
 # Docker images
 
-If you want to run Explorer on Docker refer to [Docker instructions](docker/images/README.md).
+If you want to run Explorer on Docker refer to [Docker instructions](https://github.com/skycoin/skycoin-explorer/blob/develop/docker/images/README.md).
