@@ -3,4 +3,4 @@
 
 # Development
 
-https://github.com/skycoin/skycoin-explorer/blob/develop/DEVELOPMENT.md
+https://github.com/SkycoinProject/skycoin-explorer/blob/develop/DEVELOPMENT.md
