@@ -5,4 +5,4 @@
 
 # Translations
 
-https://github.com/skycoin/skycoin-explorer/blob/develop/src/assets/i18n/README.md
+https://github.com/SkycoinProject/skycoin-explorer/blob/develop/src/assets/i18n/README.md
