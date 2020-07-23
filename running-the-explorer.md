@@ -25,14 +25,14 @@ Note: if you do not want to install NPM or build the frontend, you can use a doc
 You can clone the code of the Skycoin node in your `$GOPATH` folder and start a node instance by running the following commands:
 
 ```sh
-go get github.com/skycoin/skycoin/cmd/...
-cd $GOPATH/src/github.com/skycoin/skycoin
+go get github.com/SkycoinProject/skycoin/cmd/...
+cd $GOPATH/src/github.com/SkycoinProject/skycoin
 make run-client
 ```
 
 If you already have a copy of the Skycoin node code, you can skip the first line.
 
-For more information, go to [https://github.com/skycoin/skycoin](https://github.com/skycoin/skycoin).
+For more information, go to [https://github.com/SkycoinProject/skycoin](https://github.com/SkycoinProject/skycoin).
 
 ### Start the server
 
