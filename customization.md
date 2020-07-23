@@ -5,4 +5,4 @@
 
 # Customization
 
-https://github.com/skycoin/skycoin-explorer/blob/develop/CUSTOMIZATION.md
+https://github.com/SkycoinProject/skycoin-explorer/blob/develop/CUSTOMIZATION.md
